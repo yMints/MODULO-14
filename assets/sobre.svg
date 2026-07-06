@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="720" viewBox="0 0 1000 720">
+  <defs>
+    <linearGradient id="wall" x1="0" x2="1">
+      <stop offset="0" stop-color="#242424"/>
+      <stop offset="1" stop-color="#151515"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" x2="1">
+      <stop offset="0" stop-color="#f2cf72"/>
+      <stop offset="1" stop-color="#a56a18"/>
+    </linearGradient>
+  </defs>
+  <rect width="1000" height="720" fill="url(#wall)"/>
+  <rect y="560" width="1000" height="160" fill="#6f482b"/>
+  <path d="M0 600h1000M0 650h1000" stroke="#4b2f20" stroke-width="5"/>
+  <rect x="90" y="85" width="360" height="410" rx="20" fill="#0f0f0f" stroke="url(#gold)" stroke-width="8"/>
+  <rect x="140" y="135" width="260" height="305" rx="130" fill="#292929" stroke="#d6a84b" stroke-width="8"/>
+  <rect x="540" y="80" width="340" height="210" rx="18" fill="#181818" stroke="#4f4f4f" stroke-width="5"/>
+  <circle cx="710" cy="185" r="70" fill="none" stroke="url(#gold)" stroke-width="9"/>
+  <path d="m670 225 80-80M665 145l90 90" stroke="url(#gold)" stroke-width="10" stroke-linecap="round"/>
+  <path d="M590 520h250l55 120H535z" fill="#131313"/>
+  <rect x="615" y="420" width="200" height="160" rx="25" fill="#8d572d"/>
+  <rect x="640" y="445" width="150" height="110" rx="18" fill="#b5743d"/>
+  <rect x="694" y="575" width="22" height="75" fill="#111"/>
+  <ellipse cx="705" cy="655" rx="105" ry="20" fill="#111"/>
+  <circle cx="915" cy="115" r="34" fill="#d6a84b" opacity=".75"/>
+  <path d="M915 149v155" stroke="#d6a84b" stroke-width="6" opacity=".55"/>
+</svg>
